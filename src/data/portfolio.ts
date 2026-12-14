@@ -48,7 +48,7 @@ export const PROFILE = {
   phoneHref: 'tel:+918074216039',
   linkedin: 'https://linkedin.com/in/subhash-vanapalli',
   github: 'https://github.com/VSubhash1',
-  resumeUrl: '/Subhash_Vanapalli_Resume.pdf',
+  resumeUrl: './Subhash_Vanapalli_Resume.pdf',
   availability: 'Open to opportunities',
 };
 
