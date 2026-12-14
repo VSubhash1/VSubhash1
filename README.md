@@ -90,7 +90,7 @@
 ### GitHub Analytics & 3D Contribution Wave
 
 <div align="center">
-  <img src="https://ssr-contributions-svg.vercel.app/_/VSubhash1?chart=3dbar&gap=0.6&scale=2&flatten=2&animation=wave&animation_duration=4&animation_delay=0.06&animation_amplitude=24&animation_frequency=0.1&animation_wave_center=0_3&format=svg&weeks=34&theme=native" width="100%" alt="3D Contribution Graph" />
+  <img src="https://ssr-contributions-svg.vercel.app/_/VSubhash1?chart=3dbar&flatten=1&weeks=34&animation=wave&format=svg&gap=0.6&animation_frequency=0.2&animation_amplitude=20&theme=pink" width="100%" alt="3D Contribution Graph" />
 </div>
 
 <br />
