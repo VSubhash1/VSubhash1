@@ -1,0 +1,43 @@
+name: Switch Profile README
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Choose which README style to activate'
+        required: true
+        default: 'normal'
+        type: choice
+        options:
+          - normal
+          - styled
+
+permissions:
+  contents: write
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Switch README.md to ${{ inputs.mode }}
+        run: |
+          if [ "${{ inputs.mode }}" = "styled" ]; then
+            cp .github/README.styled.md README.md
+          else
+            cp .github/README.normal.md README.md
+          fi
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet README.md; then
+            echo "README.md is already set to ${{ inputs.mode }}."
+          else
+            git add README.md
+            git commit -m "Switch README to ${{ inputs.mode }} mode"
+            git push
+          fi
