@@ -49,16 +49,6 @@
   <img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Comet.png" width="100%" alt="Comet Divider" />
 </div>
 
-### Featured Projects
-
-| Project | Domain | Stack | Key Highlights |
-| :--- | :--- | :--- | :--- |
-| **Pedestrian Instance Segmentation (Mask R-CNN)** | Computer Vision | `Python` `PyTorch` `OpenCV` `Docker` | **85% mIoU** on PennFudanPed, **-18% false positives** via anchor/NMS tuning, **~12 FPS** GPU inference |
-| **Intent Classification System (BERT Fine-Tuning)** | NLP | `Hugging Face` `PyTorch` `FastAPI` | **93.4% test accuracy** across **77 classes** (Banking77 & CLINC150), **<120 ms** batch latency |
-| **AI-Assisted Technical Interview Companion** | GenAI · Full-Stack | `Next.js` `TypeScript` `FastAPI` `Supabase` `Docker` | Generates structured interview reports, confidence scores, and Hire / Borderline / No Hire recommendations on HF Spaces |
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated Divider" />
-
 ### Tech Stack
 
 **AI, Machine Learning & GenAI**
