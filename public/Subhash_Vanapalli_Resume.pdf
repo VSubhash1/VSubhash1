@@ -1,0 +1,114 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2411 >>
+stream
+BT
+/F1 10 Tf
+48 750 Td
+14 TL
+/F2 15 Tf
+(SUBHASH VANAPALLI) Tj
+T*
+/F1 10 Tf
+(AI/ML Engineer & Full-Stack Developer | Visakhapatnam, India) Tj
+T*
+(Email: subhashvanapalli1@gmail.com | Phone: +91-8074216039) Tj
+T*
+(LinkedIn: linkedin.com/in/subhash-vanapalli | GitHub: github.com/VSubhash1) Tj
+T*
+() Tj
+T*
+/F2 11 Tf
+(EDUCATION) Tj
+T*
+/F1 10 Tf
+(B.Tech - Computer Science and Engineering, GITAM Visakhapatnam \(2022 - Present\) | CGPA: 8.00 / 10.0) Tj
+T*
+(Senior Secondary \(Class XII\), Sri Chaitanya Raman Bhavan \(2020 - 2022\) | 90.9%) Tj
+T*
+(Secondary \(Class X\), Sri Chaitanya Techno School \(2020\) | 89.8%) Tj
+T*
+() Tj
+T*
+/F2 11 Tf
+(EXPERIENCE) Tj
+T*
+/F1 10 Tf
+(AI/ML Intern \(Remote\) - Coriolis Technologies \(August 2026 - Present\)) Tj
+T*
+(- Activity Milestones Platform: Built learner progress tracking & mentor-mentee review features.) Tj
+T*
+(- Aienstein Platform: Applied ML and prompt engineering for personalized learning & skill assessment.) Tj
+T*
+(AWS Cloud & ML Intern \(Remote\) - AICTE - Edu Skills / AWS Academy \(April 2025 - June 2025\)) Tj
+T*
+(- Studied EC2, S3, RDS, Lambda, IAM, SageMaker pipelines; earned AWS Cloud Practitioner.) Tj
+T*
+(AI/ML Intern \(Remote\) - Teach Nook \(May 2024\)) Tj
+T*
+(- Built supervised ML models for tabular classification \(Python, Pandas, Scikit-learn, ROC, F1\).) Tj
+T*
+() Tj
+T*
+/F2 11 Tf
+(SELECTED PROJECTS) Tj
+T*
+/F1 10 Tf
+(1. Pedestrian Instance Segmentation using Mask R-CNN \(Python, PyTorch, OpenCV, Docker\)) Tj
+T*
+(   - 85% mIoU on PennFudanPed; -18% false positives via anchor/NMS tuning; ~12 FPS GPU inference.) Tj
+T*
+(2. Intent Classification System using BERT Fine-Tuning \(Hugging Face, PyTorch, FastAPI\)) Tj
+T*
+(   - 93.4% test accuracy across 77 classes \(Banking77 & CLINC150\); <120 ms FastAPI batch latency.) Tj
+T*
+(3. AI-Assisted Technical Interview Companion \(TypeScript, Next.js, FastAPI, Supabase, Docker\)) Tj
+T*
+(   - Generates structured reports, confidence scores, and Hire/Borderline/No Hire recommendations.) Tj
+T*
+() Tj
+T*
+/F2 11 Tf
+(AWARDS, CERTIFICATIONS & PUBLICATION) Tj
+T*
+/F1 10 Tf
+(- 2nd Runner-Up: NIT Tadepalligudem Hackdemia Hackathon \(Jan 2025, 200+ teams\)) Tj
+T*
+(- 2nd Runner-Up: BITS Pilani AI Hackathon \(Mar 2023\)) Tj
+T*
+(- Certs: AWS Cloud Practitioner, AWS ML Foundations, ServiceNow CSA & CAD, NPTEL Software Testing) Tj
+T*
+(- Publication: IIP Series 2026 | DOI: 10.58532/nbennurNGBDB2P3C1) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002713 00000 n 
+0000002783 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2858
+%%EOF
